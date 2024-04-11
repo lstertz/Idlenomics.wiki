@@ -1,0 +1,1 @@
+Documentation related to the technical design (architecture) can be found here.
