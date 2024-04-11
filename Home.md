@@ -1,3 +1,3 @@
 Welcome to the Idlenomics design wiki!
 
-All aspects of Idlenomics' game design can be found here.
+All aspects of Idlenomics' game design and architecture can be found here.
