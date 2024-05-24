@@ -5,21 +5,23 @@ The MVP (Minimum Viable Product, or a game, in this case) will include a subset 
 # Features
 
 The game features to be included in the MVP are:
-* Player guest accounts (these may be created manually and provided through a link).
+* Player guest accounts (these may be created manually or provided through a link).
 * Total (global) population.
 * Default production of basic necessities.
   * Effectively, unemployed individuals will randomly produce small amounts of products.
 * Stocks of goods.
   * There is a global stock for every type of good that is being produced.
+* Goods expiration.
+  * Some goods (e.g., certain foods) have an expiration, they will be removed from the stocks once they have expired, without the producing company receiving any payment.
 * Quality of goods.
   * Every good can be produced in some degree of quality, requiring more work or different requirements for higher quality.
 * Population demand per good, which is driven by individuals purchasing goods from the stocks.
   * The population will require specific goods as necessities (defined in Producible Goods).
   * Individuals will have income from the jobs that they work or products that they sell during unemployment.
-  * Income for each individual is split into the different categories and qualities of goods, based on tiers for the necessity of each type of good.
+  * Income for each individual is split into the different categories and qualities of goods, based on tiers for the necessity of each type of good, which itself varies based on how much income each individual has.
   * The goods of the population, in each category and quality, will be reduced as a total across ownership by the population.
   * The income for each category and quality is reduced in exchange for goods from stocks, which replenish the population's stockpiles.
-  * Goods purchased from stocks are determined proportionately across available qualities based on the amount of income that can be spent on it.
+  * How much of a specific good is purchased is determined by its price to quality ratio, compared to other goods, and how many individuals are demanding that quality of good. Purchases are distributed among the goods, even those of the same quality at a higher price, but the same quality with a lower price will be weighted to have more purchases. (Post-MVP, players can invest in marketing to shift the weight in their favor, despite the difference in price/quality.)
 * Average quality of life.
   * For the MVP, quality of life is a measurement of how much of the population is buying the goods that they need and want and the services that can help them.
   * This is calculated by how effectively the population is maintaining its ratio of necessities purchased (np) to necessities required (nr), multiplied by the ratio of overall quality across all purchased necessities (qnp) to the total maximum quality (qnt) achievable for those goods, as well as the ratio of luxuries purchased (lp) to luxuries desired (ld), which is multiplied by the ratio of overall quality across all luxury purchases (qlp) to the total maximum quality (qlt) achievable for those goods, as well as the ratio of service work completed (sc) to total service work desired (sd), which is multiplied by the ratio of overall quality across all service work performed (qsp) to the total maximum quality (qst) achievable for that service work. These ratios are calculated independently for every type of necessity, luxury and service work, with all necessity ratios (np/nr * qnp/qnt) being multiplied together, then added to all luxury ratios (lp/ld * qlp/qlt), that have been multiplied together, with that then added to all service work ratios (sc/sd * qsp/qst). The result is then divided by 3, to reduce the value to within the range of 0 to 1. Using the defined variables for the above, the equation is modeled as: ((np/nr * qnp/qnt) * (...) + (lp/ld * qlp/qlt) * (...) + (sc/sd * qsp/qst) * (...)) / 3.
@@ -36,7 +38,7 @@ The game features to be included in the MVP are:
   * The player can spend their funds on any of their companies (to hire workers or buy things) or to start new companies.
 * Player companies.
   * The player can start companies using their own funds.
-  * The player can choose what good the company will make.
+  * The player can choose what good the company will make, also called the company's industry.
   * The player can choose, and change at any time, the quality of the goods being made.
 * Goods production.
   * The player can choose a company that they will work at.
@@ -60,11 +62,85 @@ The game features to be included in the MVP are:
   * A company can also be in the services industry.
   * Services can be contracted as needed/desired, which will be done by other companies or the population.
   * A player of a goods company may contract a services company to handle transportation of their resources/goods.
+* Natural resources.
+  * The game has resources that have limited availability for goods to be produced from.
+  * Some of these resources have a starting amount and replenish over time, unless they are overconsumed, others have a mostly pre-set amount.
+    * Some resources are related to one another, such as forests and open land. As forests are consumed, open land increases, and as forests are planted, open land decreases.
+  * The amount of constant change occurring for a resource is shown to the player.
+    * For example, there is an initial number of wild animals per an area of land, and their numbers increase over time at a rate based on how many there currently are and how much open land or forests they occupy. That rate of increase minus the current rate of consumption (from hunters) is shown.
+  * Players can sell some natural resources, such as land.
 
 # Producible Goods
 
-[List the goods that can be produced in the MVP.]
+Various goods can be produced by companies, with a limited set of such goods available in the MVP. Goods are categorized by industry and have tiers of quality, where each level of quality may require different resources and worker effort to be made. The industries, the goods they can produce, their quality tiers, their required resources, and whether they are considered a necessity or a luxury, for the MVP are:
+* Gatherer
+  1. Requires Wild Food Sources, from purchased forests, to produce raw plant-based foods (a necessity).
+* Farm, specific product can be chosen.
+  * Wheat
+    1. Requires purchased open land, to produce wheat (a material).
+  * Plant-Based Food
+    1. Requires purchased open land, to produce raw plant-based foods (a necessity).
+* Mill
+  1. Requires wheat (1) to produce flour (a material).
+* Bakery
+  1. Requires flour (1) to produce bread, a prepared plant-based food (a necessity).
+* Hunter
+  1. Requires Wild Animals, from purchased forests or land, to produce hides (a material) and raw meat (a necessity).
+* Leatherworking, specific product can be chosen.
+  * Clothing
+    1. Requires leather (1) to produce basic clothing (a necessity).
+    2. Requires leather (2) to produce basic clothing (a necessity).
+    3. Requires leather (3) to produce basic clothing (a necessity).
+    4. Requires hides (for fur) and leather to produce fur clothing (a luxury).
+  * Bags
+    1. Requires leather (1) to produce a bag (a tool and a luxury).
+    2. Requires leather (2) to produce a bag (a tool and a luxury).
+    3. Requires leather (3) to produce a bag (a tool and a luxury).
+* Tannery
+  1. Requires hides and tannin (1).
+  2. Requires hides and tannin (2).
+  3. Requires hides and tanning (3).
+* Tannin
+  1. Requires the bark of trees, produces the basic tannin (a material).
+  2. Requires plant-based food, produces a pseudo tannin (a material).
+  3. Requires Chromium Sulfate (not available in MVP), produces artificial tannin (a material).
+* Logger
+  1. Requires purchased forests, produces wood (a material).
+* Woodworker, specific product can be chosen.
+  * Wheel
+    1. Requires wood (1), to produce wheels (a tool).
+  * Cart
+    1. Requires wood (1) and wheels (1), to produce a cart (a tool and a luxury).
+* House Builder
+  1. Requires wood (1) and consumes purchased open land, to produce a simple and small house (a necessity).
+  2. Requires more wood (1) and consumes more purchased open land, to produce a medium house (a necessity).
+  3. Requires even more wood (1) and consumes even more purchased open land, to produce a large house (a luxury).
+
+Some goods will expire after a certain amount of time. These expirations are defined generally here:
+* Raw plant-based foods - short expiration
+* Raw meat - very short expiration
+* Prepared plant-based foods - mid-length expiration
 
 # Providable Services
 
-[List the services that can be provided in the MVP.]
+Some companies provide services that are helpful to the production of goods or the sustainability of an industry. Companies can generally perform these services themselves, but it takes away from production time and requires more resources to be purchased, so these service companies exist to provide an alternative way for the services to be completed. Services also have quality tiers, which can impact how effectively the service is done. The services, their quality tiers, their required resources, and what they do for the MVP are:
+* Forester
+  1. Converts open land to forests over a long work time.
+* Transportation
+  1. No required resources (just workers), moves goods from/to the stocks at the slowest rate.
+  2. Requires bags (quality determines durability), moves goods from/to the stocks at the second slowest rate.
+  3. Requires carts (quality determines durability), moves goods from/to the stocks at a medium rate.
+
+# Natural Resources
+
+Natural resources are game limited base resources that are available to all companies for the simplest goods to be produced from. Some companies only require other goods to be produced, in which they do not directly rely on natural resources. Natural resources have relationships between each other, with some being primarily static (in relation to other resources) and others replenishing over time. The natural resources and how/if they replenish over time for the MVP are:
+* Forests - Wooded land; replenishes gradually on its own as long as there is existing forests and open land.
+  * Can host a greater number of wild animals than open land.
+  * Can host wild food sources (e.g., mushrooms and berries).
+  * Increases in Forests decreases open land.
+* Open Land - Land that is unoccupied by forests. Does not change on its own.
+  * Can host a smaller number of wild animals than forests.
+* Wild Animals - Animals that can be hunted for goods production (e.g., meat and hides). Hosted in forests and open land, with a gradual increase up to the number of animals that the land can support, based on the previous number of animals, with a small number of animals migrating from other land as an additional increase.
+  * Migration does not occur if there are no wild animals remaining across all land.
+* Wild Food Sources - Food that can be gathered from the forest in which they are hosted. Replenishes with a gradual increase up to the amount of food that the forest can support, with a small number of sources coming from other land as an additional increase.
+  * Migration does not occur if there are no wild food sources remaining across all land.
