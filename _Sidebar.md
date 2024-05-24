@@ -1,4 +1,5 @@
 * [Home](https://github.com/lstertz/Idlenomics/wiki/)
 * [Game Design Documentation](https://github.com/lstertz/Idlenomics/wiki/Game-Design-Documentation)
+  * [MVP](https://github.com/lstertz/Idlenomics/wiki/MVP)
 * [Technical Design Documentation](https://github.com/lstertz/Idlenomics/wiki/Technical-Design-Documentation)
   * [Networking Architecture](https://github.com/lstertz/Idlenomics/wiki/Networking-Architecture)
