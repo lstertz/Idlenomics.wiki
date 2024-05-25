@@ -39,6 +39,15 @@ The game features to be included in the MVP are:
   * The player is granted an initial amount of money.
   * The player funds increase by any income that is leftover after any company expenses.
   * The player can spend their funds on any of their companies (to hire workers or buy things) or to start new companies.
+* Player sales.
+  * The player is informed of how much of their goods (per company) are being sold from stocks, or of any contracts for their services.
+    * This is displayed as a rate of sales over real-time, as well as what percentage of total sales from those stocks are the player's own goods.
+  * The player is informed of their rate of income, per company and as a total for their funds, as an amount over real-time for their current sales.
+* Player inventory.
+  * The player is informed of how much inventory they have on-hand (not in the stocks), per company.
+  * The player is informed of how much of the stocks inventory is their own goods.
+  * The player is informed of their capacity to satisfy additional service contracts, per company.
+  * The player is informed of how much required resources they have in-stock, per company.
 * Player companies.
   * The player can start companies using their own funds.
   * The player can choose what good the company will make, also called the company's industry.
@@ -65,6 +74,10 @@ The game features to be included in the MVP are:
   * A company can also be in the services industry.
   * Services can be contracted as needed/desired, which will be done by other companies or the population.
   * A player of a goods company may contract a services company to handle transportation of their resources/goods.
+* Good/Service price.
+  * The player can adjust the price of their goods/services.
+  * This determines how much money the player receives when their goods are sold from the stocks or when their services are contracted.
+  * This also determines how much other players may pay for a required good (for their own production/service) or for a service.
 * Natural resources.
   * The game has resources that have limited availability for goods to be produced from.
   * Some of these resources have a starting amount and replenish over time, unless they are overconsumed, others have a mostly pre-set amount.
