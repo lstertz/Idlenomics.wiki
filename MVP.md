@@ -9,6 +9,7 @@ The game features to be included in the MVP are:
 * Total (global) population.
 * Default production of basic necessities.
   * Effectively, unemployed individuals will randomly produce small amounts of products.
+  * This unorganized production should maintain a wellbeing (defined below) of about 0.4, resulting in a slowly decreasing population.
 * Stocks of goods.
   * There is a global stock for every type of good that is being produced.
 * Goods expiration.
@@ -30,8 +31,10 @@ The game features to be included in the MVP are:
   * This is a sub-calculation of the quality of life, effectively being the same but without considering luxuries in the equation, thus being (np/nr * qnp/qnt) * (...) of the previous equation.
 * Population change.
   * The rate at which the population changes is based on the variance of wellbeing from the expected equilibrium point, which is 0.7.
-    * Greater than 0.7 wellbeing results in a population increase, less than results in a population decrease.
+    * Greater than 0.7 wellbeing results in a population increase, less than 0.6 results in a population decrease.
   * If the wellbeing is greater than 0.95, then the quality of life is used to determine a higher rate of population increase.
+* Unemployment.
+  * There is a display to inform the player of how many (and what percentage) of the population is unemployed.
 * Player funds.
   * The player is granted an initial amount of money.
   * The player funds increase by any income that is leftover after any company expenses.
