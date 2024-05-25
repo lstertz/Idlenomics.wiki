@@ -14,8 +14,13 @@ The game features to be included in the MVP are:
   * There is a global stock for every type of good that is being produced.
 * Goods expiration.
   * Some goods (e.g., certain foods) have an expiration, they will be removed from the stocks once they have expired, without the producing company receiving any payment.
+* Goods Durability
+  * Some goods have a durability measurement; in that they will be destroyed after being used so many times, thus requiring replenishment (new purchases).
+  * For such goods purchased by the population, the durability is replaced by a long expiration time.
 * Quality of goods.
   * Every good can be produced in some degree of quality, requiring more work or different requirements for higher quality.
+  * Quality determines desirability for those that can afford it.
+  * Quality can also equate to greater durability for some goods.
 * Population demand per good, which is driven by individuals purchasing goods from the stocks.
   * The population will require specific goods as necessities (defined in Producible Goods).
   * Individuals will have income from the jobs that they work or products that they sell during unemployment.
@@ -43,6 +48,8 @@ The game features to be included in the MVP are:
   * The player is informed of how much of their goods (per company) are being sold from stocks, or of any contracts for their services.
     * This is displayed as a rate of sales over real-time, as well as what percentage of total sales from those stocks are the player's own goods.
   * The player is informed of their rate of income, per company and as a total for their funds, as an amount over real-time for their current sales.
+* Player expenses.
+  * The player is informed of each company's current expenses, including estimated costs from required resource use and worker wages.
 * Player inventory.
   * The player is informed of how much inventory they have on-hand (not in the stocks), per company.
   * The player is informed of how much of the stocks inventory is their own goods.
@@ -55,7 +62,7 @@ The game features to be included in the MVP are:
 * Goods production.
   * The player can choose a company that they will work at.
   * While working at a company, the company will produce its goods (if it has its required resources).
-  * This is represented by a total number of goods in stock at the company.
+  * Production is represented by the number of goods being created over real-time.
 * Hiring workers.
   * The player can hire workers to produce goods at a company, whether the player is currently working at that company or not.
   * Workers will work when required resources are available and the player has funds to pay them.
