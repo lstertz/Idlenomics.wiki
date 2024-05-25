@@ -92,6 +92,18 @@ The game features to be included in the MVP are:
   * The amount of constant change occurring for a resource is shown to the player.
     * For example, there is an initial number of wild animals per an area of land, and their numbers increase over time at a rate based on how many there currently are and how much open land or forests they occupy. That rate of increase minus the current rate of consumption (from hunters) is shown.
   * Players can sell some natural resources, such as land.
+* Player ranking.
+  * Players can view their current rankings for:
+    * Available funds (how rich the player is).
+    * Overall wealth (how valuable the player's companies are, and available funds).
+    * Businesses size (how many companies and total number of workers).
+* Game Ranking.
+  * Players can view how their game ranks compared to other games that have been played, including details such as:
+    * Population size.
+    * Population wellbeing.
+    * Number of players.
+    * Number of companies.
+    * Total global wealth (the wealth of all player businesses).
 
 # Producible Goods
 
