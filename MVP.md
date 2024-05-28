@@ -123,57 +123,75 @@ Various goods can be produced by companies, with a limited set of such goods ava
   1. Requires Wild Food Sources, from purchased forests, to produce raw plant-based foods (a necessity).
 * Farm, specific product can be chosen.
   * Wheat
-    1. Requires purchased open land and generic tools (quality determines durability and effectiveness), to produce wheat (a material).
+    1. Requires purchased open land and hoes (quality determines durability and effectiveness), to produce wheat (a material).
   * Plant-Based Food
-    1. Requires purchased open land and generic tools (quality determines durability and effectiveness), to produce raw plant-based foods (a necessity).
+    1. Requires purchased open land and hoes (quality determines durability and effectiveness), to produce raw plant-based foods (a necessity).
 * Mill
-  1. Requires wheat (1) and generic tools (quality determines durability and effectiveness) to produce flour (a material).
+  1. Requires wheat (1) and stone (quality determines durability and effectiveness) to produce flour (a material).
 * Bakery
   1. Requires flour (1), stone (2), and wood (1), to produce bread, a prepared plant-based food (a necessity).
 * Hunter
-  1. Requires Wild Animals, from purchased forests or land, to produce hides (a material) and raw meat (a necessity).
-  2. Requires Wild Animals, from purchased forests or land, and generic tools (quality determines durability and effectiveness) to produce hides (a material) and raw meat (a necessity).
+  1. Requires Wild Animals, from purchased forests or land, to produce hides (a material), bones (a tool), and raw meat (a necessity).
+  2. Requires Wild Animals, from purchased forests or land, and carving knives (quality determines durability and effectiveness) to produce hides (a material), bones (a tool), and raw meat (a necessity).
 * Leatherworking, specific product can be chosen.
   * Clothing
-    1. Requires leather (1) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
-    2. Requires leather (2) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
-    3. Requires leather (3) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
-    4. Requires leather (4) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
-    5. Requires hides (for fur), leather (3), and generic tools (quality determines durability and effectiveness) to produce fur clothing (a luxury).
-    6. Requires hides (for fur), leather (4), and generic tools (quality determines durability and effectiveness) to produce fur clothing (a luxury).
+    1. Requires leather (1) and knives/bones (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    2. Requires leather (2) and knives/bones (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    3. Requires leather (3) and knives/bones (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    4. Requires leather (4) and knives/bones (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    5. Requires hides (for fur), leather (3), and knives/bones (quality determines durability and effectiveness) to produce fur clothing (a luxury).
+    6. Requires hides (for fur), leather (4), knives/and bones (quality determines durability and effectiveness) to produce fur clothing (a luxury).
   * Bags
-    1. Requires leather (1) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
-    2. Requires leather (2) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
-    3. Requires leather (3) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
-    3. Requires leather (4) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    1. Requires leather (1) and knives/bones (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    2. Requires leather (2) and knives/bones (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    3. Requires leather (3) and knives/bones (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    3. Requires leather (4) and knives/bones (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
 * Tannery
-  1. Requires hides (1) and tannin (1).
-  2. Requires hides (2) and tannin (1).
-  3. Requires hides (2) and tannin (2).
-  4. Requires hides (2) and tanning (3).
+  1. Requires hides (1) and tannin (1), to produce leather.
+  2. Requires hides (2) and tannin (1), to produce leather.
+  3. Requires hides (2) and tannin (2), to produce leather.
+  4. Requires hides (2) and tannin (3), to produce leather.
 * Tannin
   1. Requires and consumes purchased forests, produces the basic tannin (a material) and open land (a resource).
-  2. Requires plant-based food (1) and generic tools (quality determines durability and effectiveness), produces a pseudo tannin (a material).
+  2. Requires plant-based food (1), produces a pseudo tannin (a material).
   3. Requires Chromium Sulfate (not available in MVP), produces artificial tannin (a material).
 * Stoneworker
   1. Requires and slowly consumes purchased stone fields, produces stone (a material).
-  2. Requires and slowly consumes purchased stone fields and generic tools (quality determines durability and effectiveness), produces stone (a material).
+  2. Requires and slowly consumes purchased stone fields and shovels/pickaxes (quality determines durability and effectiveness), produces stone (a material).
 * Logger
   1. Requires and consumes purchased forests, produces wood (a material) and open land (a resource).
-  2. Requires and consumes purchased forests and generic tools (quality determines durability and effectiveness), produces wood (a material) and open land (a resource).
-* Toolmaker
-  1. Requires wood (1), to produce a generic tool (a tool).
-  2. Requires wood (1) and stone (1), to produce a generic tool (a tool).
-  3. Requires wood (2) and stone (2), to produce a generic tool (a tool).
+  2. Requires and consumes purchased forests and axes (quality determines durability and effectiveness), produces wood (a material) and open land (a resource).
+* Toolmaker, specific product can be chosen.
+  * Hoe
+    1. Requires wood (1), to produce a hoe (a tool).
+    2. Requires wood (1) and stone (1), to produce a hoe (a tool).
+    3. Requires wood (2) and stone (2), to produce a hoe (a tool).
+  * Axe
+    1. Requires wood (1) and stone (1), to produce an axe (a tool).
+    2. Requires wood (2) and stone (2), to produce an axe (a tool).
+  * Shovel
+    1. Requires wood (1), to produce a shovel (a tool).
+    2. Requires wood (1) and stone (1), to produce a shovel (a tool).
+    3. Requires wood (2) and stone (2), to produce a shovel (a tool).
+  * Pickaxes
+    1. Requires wood (1) and stone (1), to produce a pickaxe (a tool).
+    2. Requires wood (2) and stone (2), to produce a pickaxe (a tool).
+  * Hammer
+    1. Requires wood (1), to produce a hammer (a tool).
+    2. Requires wood (1) and stone (1), to produce a hammer (a tool).
+    3. Requires wood (2) and stone (2), to produce a hammer (a tool).
+  * Carving Knives
+    1. Requires wood (1) and stone (1), to produce a carving knife (a tool).
+    2. Requires wood (2) and stone (2), to produce a carving knife (a tool).
 * Woodworker, specific product can be chosen.
   * Wooden Wheel
-    1. Requires wood (2) and generic tools (quality determines durability and effectiveness), to produce wooden wheels (a tool).
+    1. Requires wood (2) and axes/hammers (quality determines durability and effectiveness), to produce wooden wheels (a tool).
   * Cart
-    1. Requires wood (2), wooden heels (1), and generic tools (quality determines durability and effectiveness), to produce a cart (a tool and a luxury).
+    1. Requires wood (2), wooden heels (1), and axes/hammers (quality determines durability and effectiveness), to produce a cart (a tool and a luxury).
 * House Builder
-  1. Requires wood (1), stone (1), generic tools (quality determines durability and effectiveness), and consumes purchased open land, to produce a simple and small house (a necessity).
-  2. Requires wood (2), stone (2), generic tools (quality determines durability and effectiveness), and consumes more purchased open land, to produce a medium house (a necessity).
-  3. Requires more wood (2), more stone (2), more generic tools (quality determines durability and effectiveness), and consumes even more purchased open land, to produce a large house (a luxury).
+  1. Requires wood (1), stone (1), axes/hammers (quality determines durability and effectiveness), and consumes purchased open land, to produce a simple and small house (a necessity).
+  2. Requires wood (2), stone (2), axes/hammers (quality determines durability and effectiveness), and consumes more purchased open land, to produce a medium house (a necessity).
+  3. Requires more wood (2), more stone (2), more axes/hammers (quality determines durability and effectiveness), and consumes even more purchased open land, to produce a large house (a luxury).
 
 Some goods will expire after a certain amount of time. These expirations are defined generally here:
 * Raw plant-based foods - short expiration
@@ -184,7 +202,7 @@ Some goods will expire after a certain amount of time. These expirations are def
 
 Some companies provide services that are helpful to the production of goods or the sustainability of an industry. Companies can generally perform these services themselves, but it takes away from production time and requires more resources to be purchased, so these service companies exist to provide an alternative way for the services to be completed. Services also have quality tiers, which can impact how effectively the service is done. The services, their quality tiers, their required resources, and what they do for the MVP are:
 * Forester
-  1. Requires and consumes open land, and generic tools (quality determines durability and effectiveness), to produce forests over a long work time.
+  1. Requires and consumes open land, and shovels (quality determines durability and effectiveness), to produce forests over a long work time.
 * Transportation
   1. No required resources (just workers), moves goods from/to the stockpiles at the slowest rate.
   2. Requires bags (quality determines durability), moves goods from/to the stockpiles at the second slowest rate.
