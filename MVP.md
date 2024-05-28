@@ -118,7 +118,7 @@ The game features to be included in the MVP are:
 
 # Producible Goods
 
-Various goods can be produced by companies, with a limited set of such goods available in the MVP. Goods are categorized by industry and have tiers of quality, where each level of quality may require different resources and worker effort to be made. The industries, the goods they can produce, their quality tiers, their required resources, and whether they are considered a necessity or a luxury, for the MVP are:
+Various goods can be produced by companies, with a limited set of such goods available in the MVP. Goods are categorized by industry and have tiers of quality, where each level of quality may require different resources and worker effort to be made. The industries, the goods they can produce, their quality tiers, their required resources (with quality in parentheses), and whether the type of the good (either resource, material, tool, necessity, or luxury), for the MVP are:
 * Gatherer
   1. Requires Wild Food Sources, from purchased forests, to produce raw plant-based foods (a necessity).
 * Farm, specific product can be chosen.
