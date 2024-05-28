@@ -161,15 +161,15 @@ Various goods can be produced by companies, with a limited set of such goods ava
 * Logger
   1. Requires and consumes purchased forests, produces wood (a material) and open land (a resource).
   2. Requires and consumes purchased forests and generic tools (quality determines durability and effectiveness), produces wood (a material) and open land (a resource).
+* Toolmaker
+  1. Requires wood (1), to produce a generic tool (a tool).
+  2. Requires wood (1) and stone (1), to produce a generic tool (a tool).
+  3. Requires wood (2) and stone (2), to produce a generic tool (a tool).
 * Woodworker, specific product can be chosen.
-  * Generic Tool
-    1. Requires wood (1), to produce a generic tool (a tool).
-    2. Requires wood (1) and stone (1), to produce a generic tool (a tool).
-    3. Requires wood (2) and stone (2), to produce a generic tool (a tool).
-  * Wheel
-    1. Requires wood (2) and generic tools (quality determines durability and effectiveness), to produce wheels (a tool).
+  * Wooden Wheel
+    1. Requires wood (2) and generic tools (quality determines durability and effectiveness), to produce wooden wheels (a tool).
   * Cart
-    1. Requires wood (2), wheels (1), and generic tools (quality determines durability and effectiveness), to produce a cart (a tool and a luxury).
+    1. Requires wood (2), wooden heels (1), and generic tools (quality determines durability and effectiveness), to produce a cart (a tool and a luxury).
 * House Builder
   1. Requires wood (1), stone (1), generic tools (quality determines durability and effectiveness), and consumes purchased open land, to produce a simple and small house (a necessity).
   2. Requires wood (2), stone (2), generic tools (quality determines durability and effectiveness), and consumes more purchased open land, to produce a medium house (a necessity).
