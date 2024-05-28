@@ -156,8 +156,8 @@ Various goods can be produced by companies, with a limited set of such goods ava
   2. Requires plant-based food (1) and generic tools (quality determines durability and effectiveness), produces a pseudo tannin (a material).
   3. Requires Chromium Sulfate (not available in MVP), produces artificial tannin (a material).
 * Stoneworker
-  1. Requires purchased open land, produces stone (a material).
-  2. Requires purchased open land and generic tools (quality determines durability and effectiveness), produces stone (a material).
+  1. Requires and slowly consumes purchased stone fields, produces stone (a material).
+  2. Requires and slowly consumes purchased stone fields and generic tools (quality determines durability and effectiveness), produces stone (a material).
 * Logger
   1. Requires and consumes purchased forests, produces wood (a material) and open land (a resource).
   2. Requires and consumes purchased forests and generic tools (quality determines durability and effectiveness), produces wood (a material) and open land (a resource).
@@ -196,9 +196,10 @@ Natural resources are game limited base resources that are available to all comp
 * Forests - Wooded land; replenishes gradually on its own as long as there is existing forests and open land.
   * Can host a greater number of wild animals than open land.
   * Can host wild food sources (e.g., mushrooms and berries).
-  * Increases in Forests decreases open land.
+  * Increases inforests decreases open land.
 * Open Land - Land that is unoccupied by forests. Does not change on its own.
   * Can host a smaller number of wild animals than forests.
+* Stone Fields - Land that has harvestable stone (either on surface or beneath).
 * Wild Animals - Animals that can be hunted for goods production (e.g., meat and hides). Hosted in forests and open land, with a gradual increase up to the number of animals that the land can support, based on the previous number of animals, with a small number of animals migrating from other land as an additional increase.
   * Migration does not occur if there are no wild animals remaining across all land.
 * Wild Food Sources - Food that can be gathered from the forest in which they are hosted. Replenishes with a gradual increase up to the amount of food that the forest can support, with a small number of sources coming from other land as an additional increase.
