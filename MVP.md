@@ -1,19 +1,24 @@
 # Overview
 
-The MVP (Minimum Viable Product, or a game, in this case) will include a subset of the overall features and game capabilities. Its purpose is to provide initial direction in the development of core game functionality and to reach a point where player testing can yield useful feedback.
+The MVP (Minimum Viable Product, or a Minimally Playable Game, in this case) will include a subset of the overall features and game capabilities. Its purpose is to provide initial direction in the development of core game functionality and to reach a point where player testing can yield useful feedback.
 
 # Features
 
 The game features to be included in the MVP are:
 * Player guest accounts (these may be created manually or provided through a link).
+* Simulated worker population.
+  * The number of non-player individuals that can be employed by player companies and whose income, needs, and desires determine the majority of the simulated demand.
+* Player population.
+  * The current number of players.
 * Total (global) population.
+  * Defined by the current number of players and non-player individuals.
 * Default production of basic necessities.
-  * Effectively, unemployed individuals will randomly produce small amounts of products.
+  * Effectively, unemployed simulated workers will randomly produce small amounts of products.
   * This unorganized production should maintain a wellbeing (defined below) of about 0.4, resulting in a slowly decreasing population.
-* Stocks of goods.
-  * There is a global stock for every type of good that is being produced.
+* Stockpiles of goods.
+  * There is a global stockpile for every type of good that is being produced.
 * Goods expiration.
-  * Some goods (e.g., certain foods) have an expiration, they will be removed from the stocks once they have expired, without the producing company receiving any payment.
+  * Some goods (e.g., certain foods) have an expiration, they will be removed from the stockpiles once they have expired, without the producing company receiving any payment.
 * Goods Durability
   * Some goods have a durability measurement; in that they will be destroyed after being used so many times, thus requiring replenishment (new purchases).
   * For such goods purchased by the population, the durability is replaced by a long expiration time.
@@ -21,12 +26,14 @@ The game features to be included in the MVP are:
   * Every good can be produced in some degree of quality, requiring more work or different requirements for higher quality.
   * Quality determines desirability for those that can afford it.
   * Quality can also equate to greater durability for some goods.
-* Population demand per good, which is driven by individuals purchasing goods from the stocks.
+* Population demand per good, which is driven by individuals purchasing goods from the stockpiles.
   * The population will require specific goods as necessities (defined in Producible Goods).
   * Individuals will have income from the jobs that they work or products that they sell during unemployment.
+    * This income, for players, is the total income from their companies.
   * Income for each individual is split into the different categories and qualities of goods, based on tiers for the necessity of each type of good, which itself varies based on how much income each individual has.
   * The goods of the population, in each category and quality, will be reduced as a total across ownership by the population.
-  * The income for each category and quality is reduced in exchange for goods from stocks, which replenish the population's stockpiles.
+  * The income for each category and quality is reduced in exchange for goods from stockpiles, which replenish the individuals' stockpiles.
+    * For players, this expense is known as "personal expenses", which are deducted from the player's income.
   * How much of a specific good is purchased is determined by its price to quality ratio, compared to other goods, and how many individuals are demanding that quality of good. Purchases are distributed among the goods, even those of the same quality at a higher price, but the same quality with a lower price will be weighted to have more purchases. (Post-MVP, players can invest in marketing to shift the weight in their favor, despite the difference in price/quality.)
 * Average quality of life.
   * For the MVP, quality of life is a measurement of how much of the population is buying the goods that they need and want and the services that can help them.
@@ -35,26 +42,30 @@ The game features to be included in the MVP are:
   * For the MVP, wellbeing is a measurement of how much the population is able to buy the goods that they need, and at what quality.
   * This is a sub-calculation of the quality of life, effectively being the same but without considering luxuries in the equation, thus being (np/nr * qnp/qnt) * (...) of the previous equation.
 * Population change.
-  * The rate at which the population changes is based on the variance of wellbeing from the expected equilibrium point, which is 0.7.
+  * The rate at which the (worker) population changes is based on the variance of wellbeing from the expected equilibrium point, which is 0.7.
     * Greater than 0.7 wellbeing results in a population increase, less than 0.6 results in a population decrease.
   * If the wellbeing is greater than 0.95, then the quality of life is used to determine a higher rate of population increase.
 * Unemployment.
-  * There is a display to inform the player of how many (and what percentage) of the population is unemployed.
+  * There is a display to inform the player of how many (and what percentage) of the (worker) population is unemployed.
 * Player funds.
-  * The player is granted an initial amount of money.
-  * The player funds increase by any income that is leftover after any company expenses.
+  * The player is granted an initial amount of money as a loan.
+    * Loan repayments (with interest) are automatically deducted over time from the player's funds, as part of the personal expenses.
+    * This initial loan is enough to get any company to a stable state but has high enough repayments (in addition to other personal expenses) that an inactive or poorly strategizing player will be bankrupted within a relatively short time.
+  * The player funds increase by any income that is leftover after any company and personal expenses.
   * The player can spend their funds on any of their companies (to hire workers or buy things) or to start new companies.
 * Player sales.
-  * The player is informed of how much of their goods (per company) are being sold from stocks, or of any contracts for their services.
-    * This is displayed as a rate of sales over real-time, as well as what percentage of total sales from those stocks are the player's own goods.
+  * The player is informed of how much of their goods (per company) are being sold from stockpiles, or of any contracts for their services.
+    * This is displayed as a rate of sales over real-time, as well as what percentage of total sales from those stockpiles are the player's own goods.
   * The player is informed of their rate of income, per company and as a total for their funds, as an amount over real-time for their current sales.
 * Player expenses.
   * The player is informed of each company's current expenses, including estimated costs from required resource use and worker wages.
+  * The player is informed of their personal expenses, including the simulated costs of their necessities and luxuries, as well as their current repayment of outstanding loans.
+  * A player that runs out of money and has negative cashflow will accumulate debt (negative funds). If the player remains in debt for some time, they are forced to declare bankruptcy and have effectively lost as the game. Their 'individual' will be transferred from the player population to the worker population, where it will be considered the same as all other workers.
 * Player inventory.
-  * The player is informed of how much inventory they have on-hand (not in the stocks), per company.
-  * The player is informed of how much of the stocks inventory is their own goods.
+  * The player is informed of how much inventory they have on-hand (not in the stockpiles), per company.
+  * The player is informed of how much of the stockpiles inventory is their own goods.
   * The player is informed of their capacity to satisfy additional service contracts, per company.
-  * The player is informed of how much required resources they have in-stock, per company.
+  * The player is informed of how much required resources they have in-stockpiles, per company.
 * Player companies.
   * The player can start companies using their own funds.
   * The player can choose what good the company will make, also called the company's industry.
@@ -70,7 +81,7 @@ The game features to be included in the MVP are:
   * Workers are only available if there are unemployed members of the population.
   * Workers may leave for another company if the other company is willing to pay them much more.
 * Transporting goods/resources.
-  * Goods produced by a company must be transported to the global stock.
+  * Goods produced by a company must be transported to the global stockpile.
   * This can be done manually by the player (instead of producing things) or by assigned workers.
 * Buying required resources.
   * The player must buy any resources required for production.
@@ -83,7 +94,7 @@ The game features to be included in the MVP are:
   * A player of a goods company may contract a services company to handle transportation of their resources/goods.
 * Good/Service price.
   * The player can adjust the price of their goods/services.
-  * This determines how much money the player receives when their goods are sold from the stocks or when their services are contracted.
+  * This determines how much money the player receives when their goods are sold from the stockpiles or when their services are contracted.
   * This also determines how much other players may pay for a required good (for their own production/service) or for a service.
 * Natural resources.
   * The game has resources that have limited availability for goods to be produced from.
@@ -162,9 +173,9 @@ Some companies provide services that are helpful to the production of goods or t
 * Forester
   1. Converts open land to forests over a long work time.
 * Transportation
-  1. No required resources (just workers), moves goods from/to the stocks at the slowest rate.
-  2. Requires bags (quality determines durability), moves goods from/to the stocks at the second slowest rate.
-  3. Requires carts (quality determines durability), moves goods from/to the stocks at a medium rate.
+  1. No required resources (just workers), moves goods from/to the stockpiles at the slowest rate.
+  2. Requires bags (quality determines durability), moves goods from/to the stockpiles at the second slowest rate.
+  3. Requires carts (quality determines durability), moves goods from/to the stockpiles at a medium rate.
 
 # Natural Resources
 
