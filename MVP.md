@@ -135,17 +135,17 @@ Various goods can be produced by companies, with a limited set of such goods ava
   2. Requires Wild Animals, from purchased forests or land, and generic tools (quality determines durability and effectiveness) to produce hides (a material) and raw meat (a necessity).
 * Leatherworking, specific product can be chosen.
   * Clothing
-    1. Requires leather (1) to produce basic clothing (a necessity).
-    2. Requires leather (2) to produce basic clothing (a necessity).
-    3. Requires leather (3) to produce basic clothing (a necessity).
-    4. Requires leather (4) to produce basic clothing (a necessity).
-    5. Requires hides (for fur) and leather (3) to produce fur clothing (a luxury).
-    6. Requires hides (for fur) and leather (4) to produce fur clothing (a luxury).
+    1. Requires leather (1) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    2. Requires leather (2) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    3. Requires leather (3) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    4. Requires leather (4) and generic tools (quality determines durability and effectiveness) to produce basic clothing (a necessity).
+    5. Requires hides (for fur), leather (3), and generic tools (quality determines durability and effectiveness) to produce fur clothing (a luxury).
+    6. Requires hides (for fur), leather (4), and generic tools (quality determines durability and effectiveness) to produce fur clothing (a luxury).
   * Bags
-    1. Requires leather (1) to produce a bag (a tool and a luxury).
-    2. Requires leather (2) to produce a bag (a tool and a luxury).
-    3. Requires leather (3) to produce a bag (a tool and a luxury).
-    3. Requires leather (4) to produce a bag (a tool and a luxury).
+    1. Requires leather (1) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    2. Requires leather (2) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    3. Requires leather (3) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
+    3. Requires leather (4) and generic tools (quality determines durability and effectiveness) to produce a bag (a tool and a luxury).
 * Tannery
   1. Requires hides (1) and tannin (1).
   2. Requires hides (2) and tannin (1).
