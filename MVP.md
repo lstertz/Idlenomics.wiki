@@ -14,7 +14,7 @@ The game features to be included in the MVP are:
   * Defined by the current number of players and non-player individuals.
 * Default production of basic necessities.
   * Effectively, unemployed simulated workers will randomly produce small amounts of products.
-  * This unorganized production should maintain a wellbeing (defined below) of about 0.4, resulting in a slowly decreasing population.
+  * This unorganized production should maintain a wellbeing (defined below) that is generally below the stable population point, although it should be stable at a specific reasonable pre-organized population, resulting in a slowly decreasing population.
 * Stockpiles of goods.
   * There is a global stockpile for every type of good that is being produced.
 * Goods expiration.
