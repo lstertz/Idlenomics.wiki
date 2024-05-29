@@ -5,7 +5,9 @@ The MVP (Minimum Viable Product, or a Minimally Playable Game, in this case) wil
 # Features
 
 The game features to be included in the MVP are:
-* Player guest accounts (these may be created manually or provided through a link).
+* Player guest accounts (these may be created manually or provided through a link) for the one server/season that is running the MVP.
+* Player restart.
+  * If a player loses by running 
 * Simulated worker population.
   * The number of non-player individuals that can be employed by player companies and whose income, needs, and desires determine the majority of the simulated demand.
 * Player population.
@@ -60,7 +62,9 @@ The game features to be included in the MVP are:
 * Player expenses.
   * The player is informed of each company's current expenses, including estimated costs from required resource use and worker wages.
   * The player is informed of their personal expenses, including the simulated costs of their necessities and luxuries, as well as their current repayment of outstanding loans.
-  * A player that runs out of money and has negative cashflow will accumulate debt (negative funds). If the player remains in debt for some time, they are forced to declare bankruptcy and have effectively lost as the game. Their 'individual' will be transferred from the player population to the worker population, where it will be considered the same as all other workers.
+  * A player that runs out of money and has negative cashflow will accumulate debt (negative funds). If the player remains in debt for some time, they are forced to declare bankruptcy and have effectively lost as a game. Their 'individual' will be transferred from the player population to the worker population, where it will be considered the same as all other workers.
+* Lost player observation mode.
+  * A player that has declared bankruptcy (and lost the game) can observe the changing statistics of the game and information about what their former representative character is doing, such as who they are employed by (if anyone) or if they were 'destroyed' due to the population decreasing as the result of low wellbeing.
 * Player inventory.
   * The player is informed of how much inventory they have on-hand (not in the stockpiles), per company.
   * The player is informed of how much of the stockpiles inventory is their own goods.
