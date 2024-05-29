@@ -14,7 +14,7 @@ The game features to be included in the MVP are:
   * Defined by the current number of players and non-player individuals.
 * Default production of basic necessities.
   * Effectively, unemployed simulated workers will randomly produce small amounts of products.
-  * This unorganized production should maintain a wellbeing (defined below) that is generally below the stable population point, although it should be stable at a specific reasonable pre-organized population, resulting in a slowly decreasing population.
+  * This unorganized production should maintain a wellbeing (defined below) that is generally below the stable population point, although it should be stable at a specific reasonable pre-organized population. Effectively, without any players (or with players making poor decisions), the population should be slowly decreasing after the game starts, but one that will eventually reach a stable point.
 * Stockpiles of goods.
   * There is a global stockpile for every type of good that is being produced.
 * Goods expiration.
@@ -80,7 +80,7 @@ The game features to be included in the MVP are:
   * The player can hire workers to produce goods at a company, whether the player is currently working at that company or not.
   * Workers will work when required resources are available and the player has funds to pay them.
   * The player can set the rate at which workers are paid.
-  * Workers are only available if there are unemployed members of the population.
+  * Any unemployed workers of the population are available to work, although not necessarily willing to work for relatively low pay.
   * Workers may leave for another company if the other company is willing to pay them much more.
 * Transporting goods/resources.
   * Goods produced by a company must be transported to the global stockpile.
