@@ -6,8 +6,6 @@ The MVP (Minimum Viable Product, or a Minimally Playable Game, in this case) wil
 
 The game features to be included in the MVP are:
 * Player guest accounts (these may be created manually or provided through a link) for the one server/season that is running the MVP.
-* Player restart.
-  * If a player loses by running 
 * Simulated worker population.
   * The number of non-player individuals that can be employed by player companies and whose income, needs, and desires determine the majority of the simulated demand.
 * Player population.
